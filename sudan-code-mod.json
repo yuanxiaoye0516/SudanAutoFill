@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "sudanautofill.riteautofill",
+  "name": "仪式自动填充（全仪式）",
+  "version": "0.5.11",
+  "entry": "SudanAutoFill.dll",
+  "type": "melon-mod",
+  "minimumMelonLoader": "0.7.3"
+}

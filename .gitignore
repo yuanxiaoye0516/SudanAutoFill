@@ -1,0 +1,7 @@
+dist/
+obj/
+bin/
+*.dll
+*.pdb
+*.rsp
+backup/
